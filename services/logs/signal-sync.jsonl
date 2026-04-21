@@ -1,0 +1,441 @@
+{"ts":"2026-04-08T04:24:40.951Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":9.840400000000045}
+{"ts":"2026-04-08T04:24:40.963Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T04:25:10.943Z","event":"simulation_step","ms":1.389999999999418,"cycle":1}
+{"ts":"2026-04-08T04:25:10.953Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.0109000000011292}
+{"ts":"2026-04-08T04:25:12.829Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.845000000001164}
+{"ts":"2026-04-08T04:25:15.658Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0742000000027474}
+{"ts":"2026-04-08T04:25:17.988Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1667000000015832}
+{"ts":"2026-04-08T04:25:19.872Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2457999999969616}
+{"ts":"2026-04-08T04:25:40.940Z","event":"simulation_step","ms":0.35899999999674037,"cycle":2}
+{"ts":"2026-04-08T04:25:40.947Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.6939999999958673}
+{"ts":"2026-04-08T04:26:10.940Z","event":"simulation_step","ms":0.4003999999986263,"cycle":3}
+{"ts":"2026-04-08T04:26:10.946Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.085399999996298}
+{"ts":"2026-04-08T04:26:40.937Z","event":"simulation_step","ms":0.26600000000325963,"cycle":4}
+{"ts":"2026-04-08T04:26:40.945Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.356899999998859}
+{"ts":"2026-04-08T04:27:10.953Z","event":"simulation_step","ms":0.3364000000001397,"cycle":5}
+{"ts":"2026-04-08T04:27:10.963Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.9196999999985565}
+{"ts":"2026-04-08T04:27:40.961Z","event":"simulation_step","ms":0.4457999999867752,"cycle":6}
+{"ts":"2026-04-08T04:27:40.967Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3016000000061467}
+{"ts":"2026-04-08T04:28:10.963Z","event":"simulation_step","ms":0.3565999999991618,"cycle":7}
+{"ts":"2026-04-08T04:28:10.973Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":4.024399999994785}
+{"ts":"2026-04-08T04:28:40.971Z","event":"simulation_step","ms":0.3434000000124797,"cycle":8}
+{"ts":"2026-04-08T04:28:40.979Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9419999999809079}
+{"ts":"2026-04-08T04:29:10.987Z","event":"simulation_step","ms":0.6589999999850988,"cycle":9}
+{"ts":"2026-04-08T04:29:10.997Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.995600000023842}
+{"ts":"2026-04-08T04:29:40.993Z","event":"simulation_step","ms":0.5458000000216998,"cycle":10}
+{"ts":"2026-04-08T04:29:41.002Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.804200000013225}
+{"ts":"2026-04-08T04:29:51.460Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":8.26400000000001}
+{"ts":"2026-04-08T04:30:06.773Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.7712000000174157}
+{"ts":"2026-04-08T04:30:10.998Z","event":"simulation_step","ms":0.4202999999979511,"cycle":11}
+{"ts":"2026-04-08T04:30:11.006Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.0314000000362284}
+{"ts":"2026-04-08T04:30:40.996Z","event":"simulation_step","ms":0.40080000000307336,"cycle":12}
+{"ts":"2026-04-08T04:30:41.005Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.0129000000306405}
+{"ts":"2026-04-08T04:31:11.011Z","event":"simulation_step","ms":0.3473000000230968,"cycle":13}
+{"ts":"2026-04-08T04:31:11.019Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3841999999713153}
+{"ts":"2026-04-08T04:34:19.753Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":9.0942}
+{"ts":"2026-04-08T04:34:19.764Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T04:34:47.847Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.1052999999992608}
+{"ts":"2026-04-08T04:34:49.748Z","event":"simulation_step","ms":1.6925999999984924,"cycle":1}
+{"ts":"2026-04-08T04:34:49.756Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.9550000000017462}
+{"ts":"2026-04-08T04:34:51.225Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.490700000002107}
+{"ts":"2026-04-08T04:34:52.507Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2805000000007567}
+{"ts":"2026-04-08T04:34:58.833Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.4029999999984284}
+{"ts":"2026-04-08T04:35:19.747Z","event":"simulation_step","ms":0.3577999999979511,"cycle":2}
+{"ts":"2026-04-08T04:35:19.757Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.8990000000048894}
+{"ts":"2026-04-08T04:35:49.751Z","event":"simulation_step","ms":0.8824000000022352,"cycle":3}
+{"ts":"2026-04-08T04:35:49.761Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.821800000005169}
+{"ts":"2026-04-08T04:36:19.760Z","event":"simulation_step","ms":0.34230000000388827,"cycle":4}
+{"ts":"2026-04-08T04:36:19.768Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.1961000000010245}
+{"ts":"2026-04-08T04:36:49.765Z","event":"simulation_step","ms":0.5911999999952968,"cycle":5}
+{"ts":"2026-04-08T04:36:49.773Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.431799999991199}
+{"ts":"2026-04-08T04:37:19.772Z","event":"simulation_step","ms":0.5021000000124332,"cycle":6}
+{"ts":"2026-04-08T04:37:19.780Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.4398000000219326}
+{"ts":"2026-04-08T04:37:49.787Z","event":"simulation_step","ms":0.43940000000293367,"cycle":7}
+{"ts":"2026-04-08T04:37:49.799Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.348200000007637}
+{"ts":"2026-04-08T04:38:19.795Z","event":"simulation_step","ms":0.34349999998812564,"cycle":8}
+{"ts":"2026-04-08T04:38:19.804Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.249599999981001}
+{"ts":"2026-04-08T04:38:49.806Z","event":"simulation_step","ms":0.6396999999997206,"cycle":9}
+{"ts":"2026-04-08T04:38:49.818Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.4940999999525957}
+{"ts":"2026-04-08T04:39:19.812Z","event":"simulation_step","ms":0.6497000000090338,"cycle":10}
+{"ts":"2026-04-08T04:39:19.823Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.590100000030361}
+{"ts":"2026-04-08T04:39:49.815Z","event":"simulation_step","ms":0.34450000000651926,"cycle":11}
+{"ts":"2026-04-08T04:39:49.827Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.7635000000009313}
+{"ts":"2026-04-08T04:40:19.819Z","event":"simulation_step","ms":0.33779999997932464,"cycle":12}
+{"ts":"2026-04-08T04:40:19.828Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.8998000000137836}
+{"ts":"2026-04-08T04:40:49.829Z","event":"simulation_step","ms":0.2809999999590218,"cycle":13}
+{"ts":"2026-04-08T04:40:49.836Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.990799999970477}
+{"ts":"2026-04-08T04:41:19.835Z","event":"simulation_step","ms":0.28120000002672896,"cycle":14}
+{"ts":"2026-04-08T04:41:19.847Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.934000000008382}
+{"ts":"2026-04-08T04:41:49.837Z","event":"simulation_step","ms":0.2898999999742955,"cycle":15}
+{"ts":"2026-04-08T04:41:49.844Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2546999999904074}
+{"ts":"2026-04-08T04:42:19.848Z","event":"simulation_step","ms":0.1468999999924563,"cycle":16}
+{"ts":"2026-04-08T04:42:19.855Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.709000000031665}
+{"ts":"2026-04-08T04:42:49.861Z","event":"simulation_step","ms":0.3531999999540858,"cycle":17}
+{"ts":"2026-04-08T04:42:49.870Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.8707000000285916}
+{"ts":"2026-04-08T04:43:19.864Z","event":"simulation_step","ms":0.1841000000713393,"cycle":18}
+{"ts":"2026-04-08T04:43:19.875Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.096100000082515}
+{"ts":"2026-04-08T04:43:49.866Z","event":"simulation_step","ms":0.17940000002272427,"cycle":19}
+{"ts":"2026-04-08T04:43:49.878Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.6393000000389293}
+{"ts":"2026-04-08T04:44:19.864Z","event":"simulation_step","ms":0.166800000006333,"cycle":20}
+{"ts":"2026-04-08T04:44:19.875Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.668500000028871}
+{"ts":"2026-04-08T04:44:49.878Z","event":"simulation_step","ms":0.35329999995883554,"cycle":21}
+{"ts":"2026-04-08T04:44:49.892Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.4838999999919906}
+{"ts":"2026-04-08T04:45:19.879Z","event":"simulation_step","ms":0.3804999999701977,"cycle":22}
+{"ts":"2026-04-08T04:45:19.890Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.6395000000484288}
+{"ts":"2026-04-08T04:45:49.884Z","event":"simulation_step","ms":0.1406000000424683,"cycle":23}
+{"ts":"2026-04-08T04:45:49.895Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.6738999999361113}
+{"ts":"2026-04-08T04:46:19.874Z","event":"simulation_step","ms":0.1739000000525266,"cycle":24}
+{"ts":"2026-04-08T04:46:19.886Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.5907000000588596}
+{"ts":"2026-04-08T04:46:49.877Z","event":"simulation_step","ms":0.21210000000428408,"cycle":25}
+{"ts":"2026-04-08T04:46:49.887Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.160799999954179}
+{"ts":"2026-04-08T04:47:19.871Z","event":"simulation_step","ms":0.31869999994523823,"cycle":26}
+{"ts":"2026-04-08T04:47:19.883Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.3390999999828637}
+{"ts":"2026-04-08T04:47:49.879Z","event":"simulation_step","ms":0.1437999999616295,"cycle":27}
+{"ts":"2026-04-08T04:47:49.890Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3148000000510365}
+{"ts":"2026-04-08T04:48:19.882Z","event":"simulation_step","ms":0.17660000000614673,"cycle":28}
+{"ts":"2026-04-08T04:48:19.891Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.7804999999934807}
+{"ts":"2026-04-08T04:48:49.889Z","event":"simulation_step","ms":0.15359999996144325,"cycle":29}
+{"ts":"2026-04-08T04:48:49.899Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.174200000008568}
+{"ts":"2026-04-08T04:49:19.886Z","event":"simulation_step","ms":0.2657999999355525,"cycle":30}
+{"ts":"2026-04-08T04:49:19.896Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.4544999999925494}
+{"ts":"2026-04-08T04:49:49.893Z","event":"simulation_step","ms":0.1318999999202788,"cycle":31}
+{"ts":"2026-04-08T04:49:49.906Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":4.113499999977648}
+{"ts":"2026-04-08T04:50:19.891Z","event":"simulation_step","ms":0.17050000000745058,"cycle":32}
+{"ts":"2026-04-08T04:50:19.905Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.0782999999355525}
+{"ts":"2026-04-08T04:50:49.892Z","event":"simulation_step","ms":0.11259999999310821,"cycle":33}
+{"ts":"2026-04-08T04:50:49.898Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.957399999955669}
+{"ts":"2026-04-08T04:51:19.886Z","event":"simulation_step","ms":0.16370000003371388,"cycle":34}
+{"ts":"2026-04-08T04:51:19.893Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3153000000165775}
+{"ts":"2026-04-08T04:51:49.894Z","event":"simulation_step","ms":0.09320000000298023,"cycle":35}
+{"ts":"2026-04-08T04:51:49.900Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3408999999519438}
+{"ts":"2026-04-08T04:52:19.884Z","event":"simulation_step","ms":0.20259999996051192,"cycle":36}
+{"ts":"2026-04-08T04:52:19.890Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8303000000305474}
+{"ts":"2026-04-08T04:52:49.888Z","event":"simulation_step","ms":0.2205000000540167,"cycle":37}
+{"ts":"2026-04-08T04:52:49.895Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.248799999943003}
+{"ts":"2026-04-08T04:53:19.884Z","event":"simulation_step","ms":0.09979999996721745,"cycle":38}
+{"ts":"2026-04-08T04:53:19.891Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2430999998468906}
+{"ts":"2026-04-08T04:53:49.896Z","event":"simulation_step","ms":0.10480000008828938,"cycle":39}
+{"ts":"2026-04-08T04:53:49.902Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9749999998603016}
+{"ts":"2026-04-08T04:54:19.894Z","event":"simulation_step","ms":0.11569999996572733,"cycle":40}
+{"ts":"2026-04-08T04:54:19.900Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9078999999910593}
+{"ts":"2026-04-08T04:54:49.897Z","event":"simulation_step","ms":0.14819999993778765,"cycle":41}
+{"ts":"2026-04-08T04:54:49.904Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.977500000037253}
+{"ts":"2026-04-08T04:55:19.892Z","event":"simulation_step","ms":0.087000000057742,"cycle":42}
+{"ts":"2026-04-08T04:55:19.898Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8682999999728054}
+{"ts":"2026-04-08T04:55:37.491Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.544999999999959}
+{"ts":"2026-04-08T04:55:49.905Z","event":"simulation_step","ms":0.06709999986924231,"cycle":43}
+{"ts":"2026-04-08T04:55:49.911Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.953199999872595}
+{"ts":"2026-04-08T04:56:19.904Z","event":"simulation_step","ms":0.15400000009685755,"cycle":44}
+{"ts":"2026-04-08T04:56:19.911Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1097999999765307}
+{"ts":"2026-04-08T04:56:49.917Z","event":"simulation_step","ms":0.09580000001005828,"cycle":45}
+{"ts":"2026-04-08T04:56:49.925Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.132800000021234}
+{"ts":"2026-04-08T04:57:19.918Z","event":"simulation_step","ms":0.10800000000745058,"cycle":46}
+{"ts":"2026-04-08T04:57:19.925Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1992999999783933}
+{"ts":"2026-04-08T04:57:49.934Z","event":"simulation_step","ms":0.13829999999143183,"cycle":47}
+{"ts":"2026-04-08T04:57:49.941Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.4783999999053776}
+{"ts":"2026-04-08T04:58:19.936Z","event":"simulation_step","ms":0.14849999989382923,"cycle":48}
+{"ts":"2026-04-08T04:58:19.943Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9161000000312924}
+{"ts":"2026-04-08T04:58:49.946Z","event":"simulation_step","ms":0.09230000013485551,"cycle":49}
+{"ts":"2026-04-08T04:58:49.953Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0545000000856817}
+{"ts":"2026-04-08T04:59:18.480Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.40420000000006}
+{"ts":"2026-04-08T04:59:19.943Z","event":"simulation_step","ms":0.12280000001192093,"cycle":50}
+{"ts":"2026-04-08T04:59:19.950Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0585999998729676}
+{"ts":"2026-04-08T04:59:20.304Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.134400000000028}
+{"ts":"2026-04-08T04:59:46.730Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.461000000000013}
+{"ts":"2026-04-08T04:59:46.739Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T05:00:16.724Z","event":"simulation_step","ms":0.3518000000003667,"cycle":1}
+{"ts":"2026-04-08T05:00:16.732Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.821399999997084}
+{"ts":"2026-04-08T05:01:29.079Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.242400000000089}
+{"ts":"2026-04-08T05:01:29.089Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T05:01:59.087Z","event":"simulation_step","ms":0.6016000000017812,"cycle":1}
+{"ts":"2026-04-08T05:01:59.094Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5148000000008324}
+{"ts":"2026-04-08T05:02:29.085Z","event":"simulation_step","ms":0.03990000000339933,"cycle":2}
+{"ts":"2026-04-08T05:02:29.094Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3562999999994645}
+{"ts":"2026-04-08T05:02:59.097Z","event":"simulation_step","ms":0.03650000000197906,"cycle":3}
+{"ts":"2026-04-08T05:02:59.104Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.5192000000097323}
+{"ts":"2026-04-08T05:03:29.090Z","event":"simulation_step","ms":0.04349999999976717,"cycle":4}
+{"ts":"2026-04-08T05:03:29.096Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5639999999984866}
+{"ts":"2026-04-08T05:03:59.099Z","event":"simulation_step","ms":0.064200000022538,"cycle":5}
+{"ts":"2026-04-08T05:03:59.107Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2668000000121538}
+{"ts":"2026-04-08T05:04:29.098Z","event":"simulation_step","ms":0.04039999999804422,"cycle":6}
+{"ts":"2026-04-08T05:04:29.105Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7752000000036787}
+{"ts":"2026-04-08T05:04:59.113Z","event":"simulation_step","ms":0.15989999999874271,"cycle":7}
+{"ts":"2026-04-08T05:04:59.128Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4354999999923166}
+{"ts":"2026-04-08T05:05:29.104Z","event":"simulation_step","ms":0.04099999999743886,"cycle":8}
+{"ts":"2026-04-08T05:05:29.111Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8999999999941792}
+{"ts":"2026-04-08T05:05:59.116Z","event":"simulation_step","ms":0.11370000004535541,"cycle":9}
+{"ts":"2026-04-08T05:05:59.123Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8950000000186265}
+{"ts":"2026-04-08T05:06:29.104Z","event":"simulation_step","ms":0.055699999968055636,"cycle":10}
+{"ts":"2026-04-08T05:06:29.112Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0469000000157394}
+{"ts":"2026-04-08T05:06:59.115Z","event":"simulation_step","ms":0.08679999999003485,"cycle":11}
+{"ts":"2026-04-08T05:06:59.121Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9646000000066124}
+{"ts":"2026-04-08T05:07:26.241Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.1253000000142492}
+{"ts":"2026-04-08T05:07:27.715Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.1341000000247732}
+{"ts":"2026-04-08T05:07:29.113Z","event":"simulation_step","ms":0.8837000000057742,"cycle":12}
+{"ts":"2026-04-08T05:07:29.120Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1660999999730848}
+{"ts":"2026-04-08T05:07:59.125Z","event":"simulation_step","ms":0.15999999997438863,"cycle":13}
+{"ts":"2026-04-08T05:07:59.132Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5788000000175089}
+{"ts":"2026-04-08T05:08:29.117Z","event":"simulation_step","ms":0.31510000000707805,"cycle":14}
+{"ts":"2026-04-08T05:08:29.124Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4818000000086613}
+{"ts":"2026-04-08T05:08:59.121Z","event":"simulation_step","ms":0.43969999998807907,"cycle":15}
+{"ts":"2026-04-08T05:08:59.128Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.82740000000922}
+{"ts":"2026-04-08T05:09:29.116Z","event":"simulation_step","ms":0.22239999996963888,"cycle":16}
+{"ts":"2026-04-08T05:09:29.124Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1683000000193715}
+{"ts":"2026-04-08T05:09:59.118Z","event":"simulation_step","ms":0.21400000003632158,"cycle":17}
+{"ts":"2026-04-08T05:09:59.125Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5225000000209548}
+{"ts":"2026-04-08T05:09:59.795Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.2684999999473803}
+{"ts":"2026-04-08T05:10:01.238Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.0856999999959953}
+{"ts":"2026-04-08T05:10:02.060Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.2669999999925494}
+{"ts":"2026-04-08T05:10:02.221Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.0601000000024214}
+{"ts":"2026-04-08T05:10:02.491Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.0945000000065193}
+{"ts":"2026-04-08T05:10:02.666Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.035600000002887}
+{"ts":"2026-04-08T05:10:29.109Z","event":"simulation_step","ms":0.19750000000931323,"cycle":18}
+{"ts":"2026-04-08T05:10:29.116Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.876700000022538}
+{"ts":"2026-04-08T05:10:59.114Z","event":"simulation_step","ms":0.10109999997075647,"cycle":19}
+{"ts":"2026-04-08T05:10:59.120Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5653000000165775}
+{"ts":"2026-04-08T05:11:29.106Z","event":"simulation_step","ms":0.28780000004917383,"cycle":20}
+{"ts":"2026-04-08T05:11:29.392Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.1548000000184402}
+{"ts":"2026-04-08T05:11:59.108Z","event":"simulation_step","ms":0.37120000005234033,"cycle":21}
+{"ts":"2026-04-08T05:11:59.114Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.932299999985844}
+{"ts":"2026-04-08T05:12:29.105Z","event":"simulation_step","ms":0.20380000001750886,"cycle":22}
+{"ts":"2026-04-08T05:12:29.111Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.6661999999778345}
+{"ts":"2026-04-08T05:12:59.105Z","event":"simulation_step","ms":0.2619000000413507,"cycle":23}
+{"ts":"2026-04-08T05:12:59.111Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.2049999999580905}
+{"ts":"2026-04-08T05:13:29.107Z","event":"simulation_step","ms":0.27159999997820705,"cycle":24}
+{"ts":"2026-04-08T05:13:29.114Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8343999999342486}
+{"ts":"2026-04-08T05:13:59.113Z","event":"simulation_step","ms":0.2515000000130385,"cycle":25}
+{"ts":"2026-04-08T05:13:59.119Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7262000000337139}
+{"ts":"2026-04-08T05:14:29.101Z","event":"simulation_step","ms":0.2600000000093132,"cycle":26}
+{"ts":"2026-04-08T05:14:29.107Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.710399999981746}
+{"ts":"2026-04-08T05:14:59.102Z","event":"simulation_step","ms":0.10979999997653067,"cycle":27}
+{"ts":"2026-04-08T05:14:59.110Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0291999999899417}
+{"ts":"2026-04-08T05:15:29.092Z","event":"simulation_step","ms":0.16859999997541308,"cycle":28}
+{"ts":"2026-04-08T05:15:29.099Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.645299999974668}
+{"ts":"2026-04-08T05:15:59.095Z","event":"simulation_step","ms":0.08189999999012798,"cycle":29}
+{"ts":"2026-04-08T05:15:59.100Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3257999999914318}
+{"ts":"2026-04-08T05:16:29.095Z","event":"simulation_step","ms":0.1491999999852851,"cycle":30}
+{"ts":"2026-04-08T05:16:29.102Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7168999999994412}
+{"ts":"2026-04-08T05:16:37.353Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.408699999999953}
+{"ts":"2026-04-08T05:16:59.099Z","event":"simulation_step","ms":0.18669999996200204,"cycle":31}
+{"ts":"2026-04-08T05:16:59.106Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.6361000000033528}
+{"ts":"2026-04-08T05:17:29.098Z","event":"simulation_step","ms":0.19770000001881272,"cycle":32}
+{"ts":"2026-04-08T05:17:29.104Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5250999999698251}
+{"ts":"2026-04-08T05:17:59.112Z","event":"simulation_step","ms":0.1108999999705702,"cycle":33}
+{"ts":"2026-04-08T05:17:59.118Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3423999999649823}
+{"ts":"2026-04-08T05:18:20.437Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.614699999999971}
+{"ts":"2026-04-08T05:18:29.112Z","event":"simulation_step","ms":0.10730000003241003,"cycle":34}
+{"ts":"2026-04-08T05:18:29.119Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.279700000071898}
+{"ts":"2026-04-08T05:18:59.125Z","event":"simulation_step","ms":0.16659999988041818,"cycle":35}
+{"ts":"2026-04-08T05:18:59.132Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8862000000663102}
+{"ts":"2026-04-08T05:19:12.820Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":5.646000000000072}
+{"ts":"2026-04-08T05:19:12.829Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T05:19:48.392Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":6.946800000000053}
+{"ts":"2026-04-08T05:19:48.400Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-08T05:20:18.393Z","event":"simulation_step","ms":0.5869999999995343,"cycle":1}
+{"ts":"2026-04-08T05:20:18.399Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2119999999995343}
+{"ts":"2026-04-08T05:20:48.383Z","event":"simulation_step","ms":0.06790000000182772,"cycle":2}
+{"ts":"2026-04-08T05:20:48.390Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2629000000015367}
+{"ts":"2026-04-08T05:21:18.390Z","event":"simulation_step","ms":0.06060000001161825,"cycle":3}
+{"ts":"2026-04-08T05:21:18.396Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.051000000006752}
+{"ts":"2026-04-08T05:21:48.390Z","event":"simulation_step","ms":0.04940000000351574,"cycle":4}
+{"ts":"2026-04-08T05:21:48.397Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.202000000004773}
+{"ts":"2026-04-08T05:22:18.394Z","event":"simulation_step","ms":0.034699999989243224,"cycle":5}
+{"ts":"2026-04-08T05:22:18.402Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.6732999999949243}
+{"ts":"2026-04-09T08:28:39.088Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":6.6854000000003}
+{"ts":"2026-04-09T08:28:39.127Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-09T08:29:09.083Z","event":"simulation_step","ms":0.4536000000007334,"cycle":1}
+{"ts":"2026-04-09T08:29:09.091Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.393000000000029}
+{"ts":"2026-04-09T08:29:39.095Z","event":"simulation_step","ms":0.07390000000305008,"cycle":2}
+{"ts":"2026-04-09T08:29:39.102Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9012999999977183}
+{"ts":"2026-04-09T08:30:09.096Z","event":"simulation_step","ms":0.033400000000256114,"cycle":3}
+{"ts":"2026-04-09T08:30:09.102Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.14079999999376}
+{"ts":"2026-04-09T08:30:39.117Z","event":"simulation_step","ms":0.06680000000051223,"cycle":4}
+{"ts":"2026-04-09T08:30:39.124Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4668999999994412}
+{"ts":"2026-04-09T08:31:09.127Z","event":"simulation_step","ms":0.06719999999040738,"cycle":5}
+{"ts":"2026-04-09T08:31:09.133Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7255000000004657}
+{"ts":"2026-04-09T08:31:39.150Z","event":"simulation_step","ms":0.05770000000484288,"cycle":6}
+{"ts":"2026-04-09T08:31:39.156Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8475000000034925}
+{"ts":"2026-04-09T08:32:09.165Z","event":"simulation_step","ms":0.04750000001513399,"cycle":7}
+{"ts":"2026-04-09T08:32:09.170Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4422999999951571}
+{"ts":"2026-04-09T08:32:39.176Z","event":"simulation_step","ms":0.05340000000433065,"cycle":8}
+{"ts":"2026-04-09T08:32:39.183Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2695999999996275}
+{"ts":"2026-04-09T08:33:09.181Z","event":"simulation_step","ms":0.09179999999469146,"cycle":9}
+{"ts":"2026-04-09T08:33:09.187Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0168999999877997}
+{"ts":"2026-04-09T08:33:39.194Z","event":"simulation_step","ms":0.05920000001788139,"cycle":10}
+{"ts":"2026-04-09T08:33:39.201Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8478999999933876}
+{"ts":"2026-04-09T08:34:09.202Z","event":"simulation_step","ms":0.04210000002058223,"cycle":11}
+{"ts":"2026-04-09T08:34:09.208Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.949399999983143}
+{"ts":"2026-04-09T08:34:39.210Z","event":"simulation_step","ms":0.034099999989848584,"cycle":12}
+{"ts":"2026-04-09T08:34:39.217Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5556999999680556}
+{"ts":"2026-04-09T08:35:09.214Z","event":"simulation_step","ms":0.044600000022910535,"cycle":13}
+{"ts":"2026-04-09T08:35:09.220Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7560999999986961}
+{"ts":"2026-04-09T08:35:39.230Z","event":"simulation_step","ms":0.032100000011269,"cycle":14}
+{"ts":"2026-04-09T08:35:39.236Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.6142000000108965}
+{"ts":"2026-04-09T08:36:09.234Z","event":"simulation_step","ms":0.052100000029895455,"cycle":15}
+{"ts":"2026-04-09T08:36:09.241Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.6227000000071712}
+{"ts":"2026-04-09T08:36:39.243Z","event":"simulation_step","ms":0.052099999971687794,"cycle":16}
+{"ts":"2026-04-09T08:36:39.248Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4931999999680556}
+{"ts":"2026-04-09T08:37:09.247Z","event":"simulation_step","ms":0.04999999998835847,"cycle":17}
+{"ts":"2026-04-09T08:37:09.254Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9964000000036322}
+{"ts":"2026-04-09T08:37:39.258Z","event":"simulation_step","ms":0.08030000003054738,"cycle":18}
+{"ts":"2026-04-09T08:37:39.264Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4497999999439344}
+{"ts":"2026-04-09T08:38:09.260Z","event":"simulation_step","ms":0.02870000002440065,"cycle":19}
+{"ts":"2026-04-09T08:38:09.266Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4221999999135733}
+{"ts":"2026-04-09T08:38:39.281Z","event":"simulation_step","ms":0.0625,"cycle":20}
+{"ts":"2026-04-09T08:38:39.288Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3558000000193715}
+{"ts":"2026-04-09T08:39:09.295Z","event":"simulation_step","ms":0.04469999996945262,"cycle":21}
+{"ts":"2026-04-09T08:39:09.301Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.2071999999461696}
+{"ts":"2026-04-09T08:39:39.313Z","event":"simulation_step","ms":0.08270000002812594,"cycle":22}
+{"ts":"2026-04-09T08:39:39.318Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.1079000000609085}
+{"ts":"2026-04-09T08:40:09.316Z","event":"simulation_step","ms":0.04890000005252659,"cycle":23}
+{"ts":"2026-04-09T08:40:09.323Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4372000000439584}
+{"ts":"2026-04-09T08:40:39.332Z","event":"simulation_step","ms":0.07259999995585531,"cycle":24}
+{"ts":"2026-04-09T08:40:39.344Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.8372000000672415}
+{"ts":"2026-04-09T08:41:09.334Z","event":"simulation_step","ms":0.039499999955296516,"cycle":25}
+{"ts":"2026-04-09T08:41:09.340Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.1529999999329448}
+{"ts":"2026-04-09T08:41:39.355Z","event":"simulation_step","ms":0.037299999967217445,"cycle":26}
+{"ts":"2026-04-09T08:41:39.361Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.370399999897927}
+{"ts":"2026-04-09T08:42:09.365Z","event":"simulation_step","ms":0.18009999999776483,"cycle":27}
+{"ts":"2026-04-09T08:42:09.373Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7816999999340624}
+{"ts":"2026-04-09T08:42:39.376Z","event":"simulation_step","ms":0.040800000075250864,"cycle":28}
+{"ts":"2026-04-09T08:42:39.383Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.793100000009872}
+{"ts":"2026-04-09T08:43:09.380Z","event":"simulation_step","ms":0.045000000041909516,"cycle":29}
+{"ts":"2026-04-09T08:43:09.388Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0373000000836328}
+{"ts":"2026-04-09T08:43:39.391Z","event":"simulation_step","ms":0.05000000004656613,"cycle":30}
+{"ts":"2026-04-09T08:43:39.398Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0960000000195578}
+{"ts":"2026-04-09T08:44:09.400Z","event":"simulation_step","ms":0.05149999994318932,"cycle":31}
+{"ts":"2026-04-09T08:44:09.408Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.4733000000705943}
+{"ts":"2026-04-09T08:44:39.415Z","event":"simulation_step","ms":0.09779999998863786,"cycle":32}
+{"ts":"2026-04-09T08:44:39.426Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.5609999999869615}
+{"ts":"2026-04-09T08:45:09.417Z","event":"simulation_step","ms":0.04689999995753169,"cycle":33}
+{"ts":"2026-04-09T08:45:09.423Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7229000000515953}
+{"ts":"2026-04-09T11:00:24.221Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":7.579200000000128}
+{"ts":"2026-04-09T11:00:24.311Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-09T11:00:54.217Z","event":"simulation_step","ms":0.41239999999743304,"cycle":1}
+{"ts":"2026-04-09T11:00:54.225Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.329200000000128}
+{"ts":"2026-04-09T11:01:24.249Z","event":"simulation_step","ms":0.04020000000309665,"cycle":2}
+{"ts":"2026-04-09T11:01:24.256Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.4939000000013039}
+{"ts":"2026-04-09T11:01:54.261Z","event":"simulation_step","ms":0.05779999999504071,"cycle":3}
+{"ts":"2026-04-09T11:01:54.268Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.137799999996787}
+{"ts":"2026-04-09T11:02:24.290Z","event":"simulation_step","ms":0.04260000000067521,"cycle":4}
+{"ts":"2026-04-09T11:02:24.298Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.522499999991851}
+{"ts":"2026-04-09T11:02:54.300Z","event":"simulation_step","ms":0.03380000000470318,"cycle":5}
+{"ts":"2026-04-09T11:02:54.308Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3808999999891967}
+{"ts":"2026-04-09T11:03:24.322Z","event":"simulation_step","ms":0.11860000001615845,"cycle":6}
+{"ts":"2026-04-09T11:03:24.330Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.5156999999890104}
+{"ts":"2026-04-09T11:13:45.009Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":6.445100000000139}
+{"ts":"2026-04-09T11:13:45.018Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-09T11:14:15.008Z","event":"simulation_step","ms":0.26080000000001746,"cycle":1}
+{"ts":"2026-04-09T11:14:15.016Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.836799999997311}
+{"ts":"2026-04-09T11:14:45.030Z","event":"simulation_step","ms":0.0349999999962165,"cycle":2}
+{"ts":"2026-04-09T11:14:45.039Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.1846999999979744}
+{"ts":"2026-04-09T11:15:15.034Z","event":"simulation_step","ms":0.04260000000067521,"cycle":3}
+{"ts":"2026-04-09T11:15:15.041Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2778000000107568}
+{"ts":"2026-04-09T11:15:45.054Z","event":"simulation_step","ms":0.036000000007334165,"cycle":4}
+{"ts":"2026-04-09T11:15:45.062Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9469000000099186}
+{"ts":"2026-04-09T11:16:15.058Z","event":"simulation_step","ms":0.03580000001238659,"cycle":5}
+{"ts":"2026-04-09T11:16:15.065Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.502199999988079}
+{"ts":"2026-04-09T11:16:45.083Z","event":"simulation_step","ms":0.03499999997438863,"cycle":6}
+{"ts":"2026-04-09T11:16:45.090Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3152999999874737}
+{"ts":"2026-04-09T11:17:15.089Z","event":"simulation_step","ms":0.04199999998672865,"cycle":7}
+{"ts":"2026-04-09T11:17:15.097Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3056999999971595}
+{"ts":"2026-04-09T11:18:12.549Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":6.407000000000039}
+{"ts":"2026-04-09T11:18:12.559Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-09T11:18:42.547Z","event":"simulation_step","ms":0.24870000000009895,"cycle":1}
+{"ts":"2026-04-09T11:18:42.554Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.5976000000009662}
+{"ts":"2026-04-09T11:19:12.583Z","event":"simulation_step","ms":0.05580000000190921,"cycle":2}
+{"ts":"2026-04-09T11:19:12.590Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.58980000000156}
+{"ts":"2026-04-09T11:40:26.115Z","event":"simulation_step","ms":0.0572999999858439,"cycle":3}
+{"ts":"2026-04-09T11:40:27.778Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":4.38149999990128}
+{"ts":"2026-04-09T11:40:56.115Z","event":"simulation_step","ms":0.04090000013820827,"cycle":4}
+{"ts":"2026-04-09T11:40:56.122Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.418999999994412}
+{"ts":"2026-04-15T17:33:41.853Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":6.755900000000111}
+{"ts":"2026-04-15T17:33:41.878Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-15T17:34:11.851Z","event":"simulation_step","ms":0.48549999999886495,"cycle":1}
+{"ts":"2026-04-15T17:34:11.859Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.7142999999996391}
+{"ts":"2026-04-15T17:34:41.881Z","event":"simulation_step","ms":0.04200000000128057,"cycle":2}
+{"ts":"2026-04-15T17:34:41.889Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.698100000001432}
+{"ts":"2026-04-15T17:35:11.882Z","event":"simulation_step","ms":0.07240000000456348,"cycle":3}
+{"ts":"2026-04-15T17:35:11.889Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1679000000003725}
+{"ts":"2026-04-15T17:35:41.904Z","event":"simulation_step","ms":0.06309999999939464,"cycle":4}
+{"ts":"2026-04-15T17:35:41.913Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":3.2379000000073574}
+{"ts":"2026-04-15T17:36:11.906Z","event":"simulation_step","ms":0.04089999999268912,"cycle":5}
+{"ts":"2026-04-15T17:36:11.913Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8580000000074506}
+{"ts":"2026-04-15T17:36:41.936Z","event":"simulation_step","ms":0.08389999999781139,"cycle":6}
+{"ts":"2026-04-15T17:36:41.944Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.2608999999938533}
+{"ts":"2026-04-15T17:37:11.947Z","event":"simulation_step","ms":0.05180000001564622,"cycle":7}
+{"ts":"2026-04-15T17:37:11.955Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.0696999999927357}
+{"ts":"2026-04-15T17:37:41.979Z","event":"simulation_step","ms":0.04899999999906868,"cycle":8}
+{"ts":"2026-04-15T17:37:41.986Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.388200000015786}
+{"ts":"2026-04-15T17:38:11.980Z","event":"simulation_step","ms":0.0328999999910593,"cycle":9}
+{"ts":"2026-04-15T17:38:11.986Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9956000000238419}
+{"ts":"2026-04-15T17:38:42.010Z","event":"simulation_step","ms":0.04849999997531995,"cycle":10}
+{"ts":"2026-04-15T17:38:42.016Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.3225000000093132}
+{"ts":"2026-04-15T17:39:12.012Z","event":"simulation_step","ms":0.0565000000060536,"cycle":11}
+{"ts":"2026-04-15T17:39:12.020Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.3150999999488704}
+{"ts":"2026-04-15T17:39:42.042Z","event":"simulation_step","ms":0.10289999999804422,"cycle":12}
+{"ts":"2026-04-15T17:39:42.050Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.304699999978766}
+{"ts":"2026-04-15T17:40:12.046Z","event":"simulation_step","ms":0.08020000002579764,"cycle":13}
+{"ts":"2026-04-15T17:40:12.068Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":4.40769999998156}
+{"ts":"2026-04-15T17:40:42.073Z","event":"simulation_step","ms":0.07519999996293336,"cycle":14}
+{"ts":"2026-04-15T17:40:42.079Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.2121999999508262}
+{"ts":"2026-04-15T17:41:12.078Z","event":"simulation_step","ms":0.04989999998360872,"cycle":15}
+{"ts":"2026-04-15T17:41:12.085Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.361399999994319}
+{"ts":"2026-04-15T17:41:42.100Z","event":"simulation_step","ms":0.06560000003082678,"cycle":16}
+{"ts":"2026-04-15T17:41:42.106Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.8839000000152737}
+{"ts":"2026-04-15T17:42:12.104Z","event":"simulation_step","ms":0.07209999999031425,"cycle":17}
+{"ts":"2026-04-15T17:42:12.111Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":2.1068000000086613}
+{"ts":"2026-04-15T17:42:42.131Z","event":"simulation_step","ms":0.04119999997783452,"cycle":18}
+{"ts":"2026-04-15T17:42:42.138Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9918000000761822}
+{"ts":"2026-04-15T17:43:12.145Z","event":"simulation_step","ms":0.04760000004898757,"cycle":19}
+{"ts":"2026-04-15T17:43:12.151Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\release\\signal-sync-core.exe ENOENT","api_ms":1.9520000000484288}
+{"ts":"2026-04-15T17:43:42.619Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":6.194499999999948}
+{"ts":"2026-04-15T17:43:42.632Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-15T17:43:45.491Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":5.244299999999953}
+{"ts":"2026-04-15T17:43:45.501Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-15T17:43:59.848Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":5.985900000000015}
+{"ts":"2026-04-15T17:43:59.857Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-15T17:44:29.846Z","event":"simulation_step","ms":0.5218000000022585,"cycle":1}
+{"ts":"2026-04-15T17:44:29.854Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.672899999997753}
+{"ts":"2026-04-15T17:44:59.872Z","event":"simulation_step","ms":0.05259999999543652,"cycle":2}
+{"ts":"2026-04-15T17:44:59.968Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":4.66019999999844}
+{"ts":"2026-04-15T17:45:29.875Z","event":"simulation_step","ms":0.07789999998931307,"cycle":3}
+{"ts":"2026-04-15T17:45:29.888Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":3.649699999994482}
+{"ts":"2026-04-15T17:45:59.892Z","event":"simulation_step","ms":0.05879999999888241,"cycle":4}
+{"ts":"2026-04-15T17:45:59.901Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.75449999999546}
+{"ts":"2026-04-15T17:46:29.894Z","event":"simulation_step","ms":0.05010000002221204,"cycle":5}
+{"ts":"2026-04-15T17:46:29.902Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":1.9293000000179745}
+{"ts":"2026-04-15T17:46:59.911Z","event":"simulation_step","ms":0.0724999999802094,"cycle":6}
+{"ts":"2026-04-15T17:46:59.925Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":3.4800000000104774}
+{"ts":"2026-04-15T17:47:29.914Z","event":"simulation_step","ms":0.10050000000046566,"cycle":7}
+{"ts":"2026-04-15T17:47:29.924Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.5619999999762513}
+{"ts":"2026-04-15T17:47:59.931Z","event":"simulation_step","ms":0.04920000000856817,"cycle":8}
+{"ts":"2026-04-15T17:47:59.939Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.409299999999348}
+{"ts":"2026-04-15T17:48:29.948Z","event":"simulation_step","ms":0.10269999998854473,"cycle":9}
+{"ts":"2026-04-15T17:48:29.960Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":3.1660000000265427}
+{"ts":"2026-04-15T17:48:59.976Z","event":"simulation_step","ms":0.09220000001369044,"cycle":10}
+{"ts":"2026-04-15T17:48:59.996Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":6.991999999969266}
+{"ts":"2026-04-15T17:55:14.501Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":5.11790000000002}
+{"ts":"2026-04-15T17:55:14.511Z","event":"server_start","port":3001,"approval":false}
+{"ts":"2026-04-15T17:55:44.509Z","event":"simulation_step","ms":0.36270000000149594,"cycle":1}
+{"ts":"2026-04-15T17:55:44.518Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.5055000000029395}
+{"ts":"2026-04-15T17:56:14.535Z","event":"simulation_step","ms":0.03409999999712454,"cycle":2}
+{"ts":"2026-04-15T17:56:14.543Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.2096999999994296}
+{"ts":"2026-04-15T17:56:44.541Z","event":"simulation_step","ms":0.036600000006728806,"cycle":3}
+{"ts":"2026-04-15T17:56:44.549Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.1097999999910826}
+{"ts":"2026-04-15T17:57:14.572Z","event":"simulation_step","ms":0.05620000000635628,"cycle":4}
+{"ts":"2026-04-15T17:57:14.580Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.1904000000067754}
+{"ts":"2026-04-15T17:57:44.572Z","event":"simulation_step","ms":0.0537999999942258,"cycle":5}
+{"ts":"2026-04-15T17:57:44.580Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.0644000000029337}
+{"ts":"2026-04-15T17:58:14.600Z","event":"simulation_step","ms":0.0617000000202097,"cycle":6}
+{"ts":"2026-04-15T17:58:14.607Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":1.3606000000145286}
+{"ts":"2026-04-15T17:58:44.609Z","event":"simulation_step","ms":0.08650000000488944,"cycle":7}
+{"ts":"2026-04-15T17:58:44.617Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":1.9636999999929685}
+{"ts":"2026-04-15T17:59:14.640Z","event":"simulation_step","ms":0.046000000002095476,"cycle":8}
+{"ts":"2026-04-15T17:59:14.647Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.2784000000101514}
+{"ts":"2026-04-15T17:59:44.640Z","event":"simulation_step","ms":0.03859999997075647,"cycle":9}
+{"ts":"2026-04-15T17:59:44.648Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.101200000033714}
+{"ts":"2026-04-15T18:00:14.661Z","event":"simulation_step","ms":0.03979999996954575,"cycle":10}
+{"ts":"2026-04-15T18:00:14.669Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.3691000000108033}
+{"ts":"2026-04-15T18:00:44.664Z","event":"simulation_step","ms":0.052299999981187284,"cycle":11}
+{"ts":"2026-04-15T18:00:44.672Z","event":"optimize_fail","error":"Error: spawn D:\\hackathon things\\equinox smart path optimiser hack\\signal-sync\\services\\api\\target\\debug\\signal-sync-core.exe ENOENT","api_ms":2.018999999971129}
